@@ -1,16 +1,54 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Student Management System
 
-Currently, two official plugins are available:
+## Project Overview
+The Student Management System is a web-based application developed using React.js. It helps users manage student records easily.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- LocalStorage
 
-## React Compiler
+## Features
+- Add new students
+- Edit student details
+- Delete student records
+- Search students
+- Filter Active and Inactive students
+- Dashboard with student statistics
+- Save student data using LocalStorage
+- User-friendly interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation and Setup
 
-## Expanding the ESLint configuration
+1. Clone the repository:
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_LINK
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. Open the project folder:
+   ```bash
+   cd student-management-system
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Live Website
+YOUR_NETLIFY_WEBSITE_LINK
+
+## Developer
+BTech Information Technology Student
+
+## Conclusion
+This project provides a simple and user-friendly way to manage student records using React.js and LocalStorage.
